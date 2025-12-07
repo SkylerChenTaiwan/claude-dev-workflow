@@ -1,0 +1,97 @@
+{
+  "projectName": "Your Project Name",
+  "description": "Brief project description",
+  "version": "1.0.0",
+  "generated": "YYYY-MM-DD",
+  "architecture": {
+    "pattern": "Layered Architecture",
+    "layers": [
+      "UI - User Interface Layer",
+      "Application - Application Layer",
+      "Domain - Domain Layer",
+      "Infrastructure - Infrastructure Layer"
+    ],
+    "keyPrinciples": [
+      "Separation of Concerns",
+      "Dependency Inversion"
+    ]
+  },
+  "snapshots": {
+    "backend": {
+      "controllers": {
+        "file": ".snapshots/backend/controllers.json",
+        "description": "API Controllers",
+        "count": 0
+      },
+      "services": {
+        "file": ".snapshots/backend/services.json",
+        "description": "Business Services",
+        "count": 0
+      },
+      "repositories": {
+        "file": ".snapshots/backend/repositories.json",
+        "description": "Data Repositories",
+        "count": 0
+      }
+    },
+    "frontend": {
+      "pages": {
+        "file": ".snapshots/frontend/pages.json",
+        "description": "Pages",
+        "count": 0
+      },
+      "components": {
+        "file": ".snapshots/frontend/components.json",
+        "description": "Components",
+        "count": 0
+      },
+      "hooks": {
+        "file": ".snapshots/frontend/hooks.json",
+        "description": "Hooks",
+        "count": 0
+      }
+    }
+  },
+  "stateFiles": {
+    "overview": "STATE/overview.md - System overview",
+    "spec": "STATE/spec.md - Feature specifications",
+    "apiContract": "STATE/api-contract.yaml - API Contract",
+    "tests": "STATE/tests.md - Test list",
+    "decisions": "STATE/decisions.md - Decision records",
+    "modules": "STATE/modules.md - Module list"
+  },
+  "quickNav": {
+    "我想新增功能": {
+      "readFirst": [
+        "STATE/spec.md - 了解功能需求",
+        ".snapshots/backend/services.json - 了解現有服務"
+      ],
+      "thenModify": [
+        ".snapshots/backend/services.json - 修改或新增服務"
+      ]
+    },
+    "我想修改 API": {
+      "readFirst": [
+        "STATE/api-contract.yaml - 了解現有 API",
+        ".snapshots/backend/controllers.json - 了解 Controller 結構"
+      ]
+    },
+    "我想了解專案架構": {
+      "readFirst": [
+        "STATE/overview.md - 系統總覽"
+      ]
+    }
+  },
+  "namingConventions": {
+    "controller": "Handle HTTP requests",
+    "service": "Business logic",
+    "repository": "Data access",
+    "policy": "Pure business rules",
+    "calculator": "Pure calculation logic"
+  },
+  "usage": {
+    "forAI": "Before starting any task, read STATE/overview.md to understand system state, then use quickNav to find related files",
+    "forDevelopers": "Snapshot is an auto-generated project map. After modifying code, run npm run update-snapshots to update",
+    "updateCommand": "npm run update-snapshots"
+  }
+}
