@@ -20,3 +20,14 @@ build/
 .env
 .env.local
 .env.*.local
+
+# Claude Code runtime files
+.claude/runtime/
+.claude/current-task.md
+
+# STATE developing files (可選：如果你想 commit 開發中的規劃)
+# STATE/developing/
+
+# 專案特定的 .claude/commands/（如果有自定義指令）
+# .claude/commands/*
+# !.claude/commands/README.md
